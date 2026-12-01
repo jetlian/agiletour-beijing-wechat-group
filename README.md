@@ -7,7 +7,7 @@
 
 ## 页面预览
 
-![北京敏捷社区活动粉丝群二维码](images/agile-bj-wechat.jpg)
+![北京敏捷社区活动粉丝群二维码](agile-bj-wechat.jpg)
 
 ## 功能特点
 
